@@ -54,6 +54,16 @@ npm run build
 
 Requires Node.js 18+. Output: `dist/bundle.js` (shasum must match the table above after publish).
 
+## Publish to npm (scoped public)
+
+Aligned with [npm scoped public packages](https://docs.npmjs.com/creating-and-publishing-scoped-public-packages/) and [updating versions](https://docs.npmjs.com/updating-your-published-package-version-number):
+
+1. Auth as maintainer `oman2026`: `npm login --auth-type=web` **or** set `NPM_TOKEN` (granular token, Read and write publish; Bypass 2FA if required).
+2. Preflight + publish: `.\scripts\publish-npm.ps1` (Windows) or `npm run build && npm publish --access public`.
+3. Confirm: https://www.npmjs.com/package/@oman2026/metamask-assets-snap shows **1.0.5**, host `explorer.primevertexlabs.com.mx`, scopes 73571/5000/73572/1.
+
+CI alternative: GitHub Actions workflow `publish-npm` (secret `NPM_TOKEN`) + tag `v1.0.5`, or `workflow_dispatch`.
+
 ## Allowlist
 
 This Snap uses permissions that are **not** on MetaMask’s open-permissions list, so

@@ -21,7 +21,10 @@
   "scripts": {
     "build": "mm-snap build",
     "serve": "mm-snap serve",
-    "start": "mm-snap watch"
+    "start": "mm-snap watch",
+    "prepublishOnly": "npm run build",
+    "pack:check": "npm pack --dry-run",
+    "publish:public": "npm publish --access public"
   },
   "dependencies": {
     "@metamask/snaps-sdk": "12.0.0"
