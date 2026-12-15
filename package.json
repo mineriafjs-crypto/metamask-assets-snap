@@ -48,5 +48,10 @@
   "author": "SELEMAN",
   "engines": {
     "node": ">=18"
+  },
+  "overrides": {
+    "qs": "6.16.1",
+    "terser": "5.51.3",
+    "fast-xml-parser": "^5.12.0"
   }
 }
