@@ -1,7 +1,7 @@
 {
   "name": "@oman2026/metamask-assets-snap",
-  "version": "1.0.4",
-  "description": "SELEMAN Chain (eip155:73571) asset prices and metadata for MetaMask Tokens via SIP-29",
+  "version": "1.0.5",
+  "description": "Precios, logos y sparklines SELEMAN (73571), Mantle (5000) y Ethereum lab (73572/1) en MetaMask Tokens (SIP-29). Backend: explorer.primevertexlabs.com.mx",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mineriafjs-crypto/metamask-assets-snap.git"
@@ -45,11 +45,5 @@
   "author": "SELEMAN",
   "engines": {
     "node": ">=18"
-  },
-  "overrides": {
-    "proxy-addr": "^2.0.8",
-    "brace-expansion@1": "^1.1.21",
-    "uuid": "^11.1.1",
-    "bn.js@5": "^5.2.3"
   }
 }

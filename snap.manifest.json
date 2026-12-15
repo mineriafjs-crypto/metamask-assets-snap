@@ -1,13 +1,13 @@
 {
-  "version": "1.0.4",
-  "description": "Precios, logos y sparklines SELEMAN Chain (73571) en MetaMask Tokens (SIP-29).",
+  "version": "1.0.5",
+  "description": "Precios, logos y sparklines SELEMAN (73571), Mantle (5000) y Ethereum lab (73572/1) en MetaMask Tokens (SIP-29).",
   "proposedName": "SELEMAN Assets",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mineriafjs-crypto/metamask-assets-snap.git"
   },
   "source": {
-    "shasum": "VyURgtZMeukJCGb8COO3gNLiAsHPY6hL3fT0VqQ1pgo=",
+    "shasum": "D2/TB6tHe+N0KrKBAe6zraD4LK0aZ6zjEp7uceUhEX4=",
     "location": {
       "npm": {
         "filePath": "dist/bundle.js",
@@ -20,7 +20,7 @@
   "initialPermissions": {
     "endowment:network-access": {},
     "endowment:assets": {
-      "scopes": ["eip155:73571"]
+      "scopes": ["eip155:73571", "eip155:5000", "eip155:73572", "eip155:1"]
     },
     "snap_getPreferences": {}
   },
