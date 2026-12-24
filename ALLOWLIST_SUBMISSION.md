@@ -24,7 +24,9 @@ Guide: https://docs.metamask.io/snaps/how-to/get-allowlisted/
 | Surface | Status |
 | --- | --- |
 | Local package.json / snap.manifest.json | 1.0.5 + triangle icon + scopes 73571/5000/73572/1 |
-| npm latest (target after publish) | 1.0.5 |
+| npm latest | **1.0.5** (published; gitHead `26560b290e405bbefa951542555d169cbc2ca20c` no está en este repo GitHub) |
+| GitHub description | Source and npm latest: 1.0.5 (aligned 2026-12-24) |
+| LICENSE file | MIT LICENSE in repository root |
 | Backend host | `https://explorer.primevertexlabs.com.mx` (not monarcaproject) |
 | Dashboard Snap ID | `npm:@oman2026/metamask-assets-snap` |
 | Dashboard retry flag | `seleman.mm.snapAsked.v9` |

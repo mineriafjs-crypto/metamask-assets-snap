@@ -16,7 +16,8 @@
     "dist/",
     "images/",
     "snap.manifest.json",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
     "build": "mm-snap build",

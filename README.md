@@ -80,4 +80,4 @@ Until approval, Stable may still show *not on the allowlist*.
 
 ## License
 
-MIT
+MIT. See the [LICENSE](./LICENSE) file in the repository root.
