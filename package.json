@@ -1,6 +1,6 @@
 {
   "name": "@oman2026/metamask-assets-snap",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Precios, logos y sparklines SELEMAN (73571), Mantle (5000) y Ethereum lab (73572/1) en MetaMask Tokens (SIP-29). Backend: explorer.primevertexlabs.com.mx",
   "repository": {
     "type": "git",
@@ -23,6 +23,7 @@
     "build": "mm-snap build",
     "serve": "mm-snap serve",
     "start": "mm-snap watch",
+    "prepare": "patch-package",
     "prepublishOnly": "npm run build",
     "pack:check": "npm pack --dry-run",
     "publish:public": "npm publish --access public"
@@ -32,7 +33,8 @@
   },
   "devDependencies": {
     "@metamask/snaps-cli": "^8.4.1",
-    "typescript": "^7.0.2"
+    "patch-package": "^8.0.1",
+    "typescript": "^7.1.2"
   },
   "publishConfig": {
     "access": "public",
@@ -54,6 +56,7 @@
     "qs": "6.16.1",
     "terser": "5.51.3",
     "fast-xml-parser": "^5.12.0",
-    "uuid": "11.1.1"
+    "uuid": "11.1.1",
+    "cron-parser": "5.10.7"
   }
 }
