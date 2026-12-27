@@ -1,0 +1,35 @@
+diff --git a/node_modules/@metamask/snaps-utils/dist/cronjob.cjs b/node_modules/@metamask/snaps-utils/dist/cronjob.cjs
+index 41eb3c1..61fbb4d 100644
+--- a/node_modules/@metamask/snaps-utils/dist/cronjob.cjs
++++ b/node_modules/@metamask/snaps-utils/dist/cronjob.cjs
+@@ -16,7 +16,7 @@ exports.CronjobRpcRequestStruct = (0, superstruct_1.object)({
+ });
+ exports.CronExpressionStruct = (0, superstruct_1.refine)((0, superstruct_1.string)(), 'cronjob expression', (value) => {
+     try {
+-        (0, cron_parser_1.parseExpression)(value);
++        cron_parser_1.CronExpressionParser.parse(value);
+         return true;
+     }
+     catch {
+diff --git a/node_modules/@metamask/snaps-utils/dist/cronjob.mjs b/node_modules/@metamask/snaps-utils/dist/cronjob.mjs
+index 061dd58..3f55899 100644
+--- a/node_modules/@metamask/snaps-utils/dist/cronjob.mjs
++++ b/node_modules/@metamask/snaps-utils/dist/cronjob.mjs
+@@ -2,7 +2,7 @@ import { selectiveUnion } from "@metamask/snaps-sdk";
+ import { array, create, object, optional, refine, string } from "@metamask/superstruct";
+ import { hasProperty, isObject, JsonRpcIdStruct, JsonRpcParamsStruct, JsonRpcVersionStruct } from "@metamask/utils";
+ import $cronparser from "cron-parser";
+-const { parseExpression } = $cronparser;
++const { CronExpressionParser } = $cronparser;
+ import { ISO8601DurationStruct } from "./time.mjs";
+ export const CronjobRpcRequestStruct = object({
+     jsonrpc: optional(JsonRpcVersionStruct),
+@@ -12,7 +12,7 @@ export const CronjobRpcRequestStruct = object({
+ });
+ export const CronExpressionStruct = refine(string(), 'cronjob expression', (value) => {
+     try {
+-        parseExpression(value);
++        CronExpressionParser.parse(value);
+         return true;
+     }
+     catch {
